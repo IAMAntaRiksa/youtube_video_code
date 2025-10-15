@@ -1,0 +1,43 @@
+name: dio_clean_architecture_example
+description: A Flutter project demonstrating Dio client with Clean Architecture
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Dependency Injection
+  get_it: ^7.6.0
+  injectable: ^2.3.2
+
+  # HTTP Client
+  dio: ^5.4.0
+  dio_smart_retry: ^6.0.0
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # Logging
+  logger: ^2.0.2+1
+
+  # Value Equality
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code Generation
+  injectable_generator: ^2.4.1
+  build_runner: ^2.4.7
+
+  # Linting
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
